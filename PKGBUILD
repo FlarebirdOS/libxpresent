@@ -1,6 +1,6 @@
 pkgname=libxpresent
-pkgver=1.0.1
-pkgrel=1
+pkgver=1.0.2
+pkgrel=2
 pkgdesc="X Present Extension library"
 arch=('x86_64')
 url="https://gitlab.freedesktop.org/xorg/lib/libxpresent"
@@ -15,7 +15,7 @@ depends=(
 )
 makedepends=('xorg-util-macros')
 source=(https://www.x.org/pub/individual/lib/libXpresent-${pkgver}.tar.xz)
-sha256sums=(b964df9e5a066daa5e08d2dc82692c57ca27d00b8cc257e8e960c9f1cf26231b)
+sha256sums=(4e5b21b4812206a4b223013606ae31170502c1043038777a1ef8f70c09d37602)
 
 build() {
     cd libXpresent-${pkgver}
